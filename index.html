@@ -9221,6 +9221,15 @@ button.dtb[data-act="tobn"]{min-height:30px;padding:4px 8px}
 }
 @media (max-width:700px){header.top.kit .tc{width:100%;box-sizing:border-box}}
 </style>
+<style>
+/* v181: oyuncu ve top küçültme */
+.lpl b{width:17px!important;height:17px!important;font-size:9px!important;border-width:1.5px!important}
+.lpl.car span,.lpl.sel span,.lfield.names .lpl span{top:19px!important}
+.lball{width:8px!important;height:8px!important;margin:-4px 0 0 -4px!important}
+.tv .lpl b{width:calc(var(--H)*.0175)!important;height:calc(var(--H)*.0175)!important;font-size:calc(var(--H)*.0085)!important}
+.tv .lpl span{font-size:calc(var(--H)*.0105)!important}
+.tv .lball{width:calc(var(--H)*.0125)!important;height:calc(var(--H)*.0125)!important;margin:calc(var(--H)*-.00625) 0 0 calc(var(--H)*-.00625)!important}
+</style>
 </head>
 <body>
 <noscript><h1>Teknik Direktör 27 Lite</h1><p>Tarayıcıda ücretsiz oynanan futbol menajerlik oyunu: 24 ülkede 34 lig, 564 kulüp, gerçek oyuncular, Avrupa kupaları, transfer, gözlemci sistemi ve çok oyunculu lig. Oynamak için JavaScript gerekir.</p></noscript>
@@ -10312,6 +10321,8 @@ LG.forEach(l => { if (!DATA.real[l.id]) {
 } });
 const EXTRA_X = { "Legia Warszawa": [["Kacper Tobiasz", "GK", 23], ["Ryoya Morishita", "CAM", 29], ["Steve Kapuadi", "CB", 27], ["Juergen Elitim", "CM", 26], ["Paweł Wszołek", "RW", 33], ["Rafał Augustyniak", "CDM", 32], ["Marc Gual", "ST", 29], ["Radovan Pankov", "CB", 31], ["Luquinhas", "LW", 29], ["Jean-Pierre Nsame", "ST", 32], ["Ruben Vinagre", "LB", 27], ["Petar Stojanović", "RB", 30], ["Kamil Piątkowski", "CB", 25], ["Bartosz Kapustka", "CAM", 29], ["Wojciech Urbański", "CM", 21], ["Mileta Rajović", "ST", 26]], "Raków Częstochowa": [["Kacper Trelowski", "GK", 24], ["Zoran Arsenić", "CB", 31], ["Stratos Svarnas", "CB", 29], ["Fran Tudor", "RB", 30], ["Giannis Papanikolaou", "CM", 31], ["Ivi López", "CAM", 31], ["Karol Struski", "CM", 28], ["Bogdan Racovițan", "CB", 29], ["Lamine Diaby-Fadiga", "ST", 24], ["Vladyslav Kocherhin", "CM", 28], ["Oskar Repka", "RB", 21], ["Michael Ameyaw", "RW", 26], ["Jonatan Brunes", "ST", 22]], "Pogoń Szczecin": [["Valentin Cojocaru", "GK", 26], ["Linus Wahlqvist", "RB", 29], ["Benedikt Zech", "CB", 35], ["Efthymios Koulouris", "ST", 30], ["Kamil Grosicki", "RW", 37], ["Fredrik Ulvestad", "CM", 33], ["Mariusz Fornalczyk", "LW", 23], ["Sebastian Kowalczyk", "LW", 29], ["Adrian Przyborek", "CM", 19], ["Leo Borges", "ST", 30]], "Górnik Zabrze": [["Marcel Łubik", "GK", 23], ["Lukas Podolski", "ST", 41], ["Erik Janža", "LB", 33], ["Paweł Olkowski", "RB", 35], ["Patrik Hellebrand", "CM", 27], ["Taofeek Ismaheel", "RW", 22], ["Sebastian Bergier", "ST", 29], ["Rafał Kurzawa", "CM", 33], ["Kryspin Szcześniak", "CM", 27]], "Cracovia": [["Sebastian Madejski", "GK", 30], ["Virgil Ghiță", "CB", 27], ["Benjamin Källman", "ST", 28], ["Amir Al-Ammari", "CM", 28], ["Filip Rózga", "CAM", 19], ["Otar Kakabadze", "RB", 30], ["Mikkel Maigaard", "ST", 28]], "Piast Gliwice": [["František Plach", "GK", 33], ["Jakub Czerwiński", "CB", 34], ["Patryk Dziczek", "CM", 27], ["Michał Chrapek", "CM", 34], ["Jorge Félix", "RW", 32], ["Erik Jirka", "ST", 29], ["Fabian Piasecki", "ST", 29], ["Quentin Boisgard", "CAM", 30]], "Śląsk Wrocław": [["Matías Nahuel", "CAM", 29], ["Sebastian Musiolik", "ST", 30], ["Piotr Samiec-Talar", "RW", 28], ["Mateusz Żukowski", "RW", 24]], "Widzew Łódź": [["Mateusz Kochalski", "GK", 26], ["Juan Ibiza", "CB", 31], ["Imad Rondić", "ST", 30], ["Marek Hanousek", "CM", 35], ["Fran Álvarez", "CM", 27], ["Sebastian Kerk", "LW", 31], ["Bartłomiej Pawłowski", "RW", 34]], "Korona Kielce": [["Xavier Dziekoński", "GK", 27], ["Martin Remacle", "CAM", 29], ["Jewgienij Szykawka", "ST", 30], ["Pau Resta", "CB", 30], ["Adrián Dalmau", "ST", 34]], "GKS Katowice": [["Dawid Kudła", "GK", 33], ["Adrian Błąd", "LW", 35], ["Borja Galán", "LB", 32]], "Radomiak Radom": [["Gabriel Kobylak", "GK", 26], ["Leandro", "RW", 29], ["Maurides", "ST", 32]], "Wisła Płock": [["Dominik Furman", "CM", 34], ["Alan Uryga", "CB", 32]], "Malmö": [["Johan Dahlin", "GK", 38], ["Anders Christiansen", "CM", 35], ["Isaac Kiese Thelin", "ST", 33], ["Taha Ali", "LW", 24], ["Gabriel Busanello", "LB", 30], ["Hugo Larsson", "CM", 22], ["Colin Rösler", "ST", 25], ["Lasse Berg Johnsen", "ST", 27]], "Häcken": [["Peter Abrahamsson", "GK", 28], ["Amor Layouni", "RW", 32], ["Erik Flataker", "CB", 28], ["Alexander Jeremejeff", "ST", 32], ["Samuel Gustafson", "CM", 31], ["Even Hovland", "CB", 30], ["Jeppe Okkels", "CAM", 28]], "Djurgården": [["Jacob Rinne", "GK", 31], ["Hampus Finndell", "CM", 28], ["Marcus Danielson", "CB", 36], ["Daniel Stensson", "CB", 36], ["Mikael Marqués", "ST", 28], ["Gustav Wikheim", "LW", 28], ["Elias Durmaz", "RW", 29]], "Elfsborg": [["Isak Pettersson", "GK", 26], ["Sebastian Holmén", "CB", 34], ["Johan Hammar", "LB", 33], ["Besfort Zeneli", "CM", 28], ["Simon Hedlund", "RW", 31], ["Michael Baidoo", "ST", 25]], "AIK": [["Kristoffer Nordfeldt", "GK", 36], ["Sotirios Papagiannopoulos", "CB", 36], ["Eskil Edh", "CM", 25], ["Nils Zatterström", "RW", 27], ["Mohanad Jeahze", "LB", 27], ["Bilal Hussein", "CM", 26], ["Kristian Lindberg", "ST", 28]], "Hammarby": [["Oscar Jansson", "GK", 35], ["Montader Madjed", "LW", 27], ["Darijan Bojanić", "CM", 30], ["Fredrik Hammar", "CB", 34], ["Markus Karlsson", "ST", 28], ["Astrit Selmani", "RW", 27], ["Nahir Besara", "CAM", 34]], "IFK Göteborg": [["Elis Bishesari", "GK", 28], ["Gustav Lindgren", "CB", 31], ["Malick Yalcouyé", "CM", 26], ["Tobias Heintz", "LW", 30], ["Sebastian Ohlsson", "RB", 34], ["Tobias Sana", "LW", 34]], "Kalmar": [["Lucas Hägg Johansson", "GK", 29], ["Viktor Jovanović", "CB", 27]], "Sirius": [["Leo Walta", "CAM", 29], ["Jusef Erabi", "ST", 27], ["Gustav Granath", "CB", 27]], "Norrköping": [["Kristoffer Thydell", "GK", 31], ["Christoffer Nyman", "ST", 34], ["Simon Skrabb", "LW", 35]], "Rapid Wien": [["Niklas Hedl", "GK", 24], ["Jonas Auer", "CB", 26], ["Matthias Seidl", "CAM", 25], ["Louis Schaub", "CAM", 31], ["Guido Burgstaller", "ST", 36], ["Isak Jansson", "RW", 25], ["Mamadou Sangaré", "CDM", 28], ["Romeo Amane", "LW", 22], ["Bendeguz Bolla", "RB", 26], ["Jannes Horn", "LB", 28], ["Nenad Cvetković", "CB", 27], ["Roman Kerschbaum", "CM", 34]], "Austria Wien": [["Samuel Sahin-Radlinger", "GK", 32], ["Marko Raguž", "ST", 28], ["Dominik Fitz", "CAM", 27], ["Aleksandar Dragović", "CB", 34], ["Manfred Fischer", "CM", 30], ["Johannes Eggestein", "ST", 27], ["Matteo Meisl", "CB", 25]], "Wolfsberger AC": [["Thierno Ballo", "RW", 26], ["Matthäus Taferner", "LW", 28], ["Dominik Baumgartner", "CM", 30], ["Maurice Malone", "ST", 25]], "Hartberg": [["Tobias Kainz", "CM", 34]], "Rijeka": [["Ante Majstorović", "CB", 22], ["Nediljko Labrović", "GK", 27], ["Tiago Dantas", "CM", 25], ["Justas Lasickas", "LW", 28]], "Osijek": [["Nikola Katić", "CB", 29], ["Dino Špehar", "ST", 25], ["Dario Čanađija", "CB", 28]], "Lokomotiva": [["Mihael Žaper", "LB", 24], ["Fran Tomek", "CM", 27]], "FCSB": [["Ștefan Târnovanu", "GK", 25], ["Darius Olaru", "CM", 27], ["Florin Tănase", "CAM", 31], ["Daniel Bîrligea", "ST", 25], ["Octavian Popescu", "CAM", 23], ["Mihai Pintilii", "CM", 41], ["Risto Radunović", "CB", 34], ["Joyskim Dawa", "CB", 29], ["Malcom Edjouma", "CM", 27]], "CFR Cluj": [["Cătălin Straton", "GK", 27], ["Mike Cestor", "CB", 27], ["Mateo Susić", "CM", 28], ["Louis Munteanu", "ST", 23], ["Ciprian Deac", "CAM", 39], ["Emmanuel Culio", "CAM", 32], ["Cătălin Carp", "CM", 29]], "Rapid București": [["Marian Aioani", "GK", 34], ["Alexandru Dobre", "CM", 27], ["Claudiu Petrila", "LW", 27], ["Danny Armstrong", "LW", 27], ["Jakub Hromada", "CM", 29], ["Ianis Stoica", "ST", 22]], "Dinamo București": [["Dennis Politic", "LW", 28], ["Alexandru Musi", "LW", 27], ["Raul Opruț", "CB", 24], ["Alberto Soro", "CAM", 31]], "Farul Constanța": [["Alexandru Mățan", "ST", 27], ["Daniel Popa", "CM", 28], ["Alexandru Ciucur", "CB", 29]], "UTA Arad": [["Valentin Ghiță", "GK", 30], ["Alexandru Mitrița", "RW", 31], ["Antonio Ionuț Dragomir", "CM", 27]], "Dynamo Kyiv": [["Ruslan Neshcheret", "GK", 24], ["Vladyslav Kabaev", "RW", 29], ["Vladyslav Vanat", "ST", 24], ["Volodymyr Brazhko", "CM", 25], ["Oleksandr Karavaev", "RB", 33], ["Denys Popov", "CB", 27], ["Taras Mykhavko", "CB", 25], ["Oleksandr Pikhalyonok", "CAM", 28], ["Eduardo Guerrero", "ST", 29], ["Mykola Mykhaylenko", "CM", 28], ["Andriy Yarmolenko", "LW", 36], ["Vladyslav Dubinchak", "CB", 26]], "Polissya Zhytomyr": [["Yevhen Past", "GK", 32], ["Ruslan Babenko", "CM", 27], ["Artem Bondarenko", "CM", 26], ["Oleksandr Safronov", "ST", 24]], "Kryvbas": [["Oleksiy Palamarchuk", "GK", 32], ["Valeriy Bondar", "CB", 26], ["Mykola Ohirya", "CM", 28]], "Zorya Luhansk": [["Mykyta Kryukov", "CB", 26], ["Denys Chekh", "RB", 26]], "Oleksandriya": [["Anatoliy Trubin", "GK", 24]], "Epicentr": [["Bohdan Biloshevskyi", "GK", 28]], "Metalist 1925": [["Pavlo Polehenko", "LW", 27]], "Rukh Lviv": [["Ihor Kharatin", "CM", 31]], "Omonia": [["Fotis Papoulis", "CM", 32], ["Fabiano Leismann", "GK", 34], ["Nicholas Ioannou", "CB", 31], ["Charalambos Kyriakou", "RW", 29], ["Jordi Sánchez", "CB", 28], ["Daniel Kovacik", "ST", 26], ["Mikael Mandron", "ST", 30], ["Dani Pacheco", "CAM", 35], ["Nikos Panayiotou", "CM", 29], ["Fotis Kitsos", "CB", 29]], "Pafos": [["Neophytos Michail", "GK", 36], ["Jajá", "ST", 32], ["Pieros Sotiriou", "ST", 32], ["Luckassen", "CB", 31], ["Bruno", "CM", 27], ["Derrick Luckassen", "CB", 31], ["Anderson Silva", "ST", 28], ["David Luiz", "CB", 38], ["Vinícius Souza", "CDM", 27]], "APOEL": [["Vid Belec", "GK", 35], ["Gerard Garrido", "CB", 29], ["Marcos Antônio", "CDM", 35], ["Nuno Santos", "LW", 32], ["Jaime Pérez", "CAM", 32], ["Anton Maglica", "ST", 30]], "Apollon Limassol": [["Dušan Kuciak", "GK", 40], ["Ioannis Pittas", "ST", 29], ["Kyriakos Savvidis", "CM", 27], ["Lazaros Christodoulopoulos", "CM", 38], ["Mislav Orsić", "LW", 33], ["Willy Semedo", "LW", 31]], "AEK Larnaca": [["Vana Alves", "GK", 33], ["Tomáš Huk", "CB", 31], ["Mickaël Alves", "LB", 29], ["Hélder Lopes", "ST", 33], ["Antonio Šunjić", "CB", 28]], "Anorthosis": [["Konstantinos Kakoullis", "GK", 28], ["Jonathan Cardoso", "CM", 32], ["Gilberto", "ST", 34]], "Paks": [["Ádám Kovácsik", "GK", 36], ["Gergő Nagy", "CB", 27], ["Szabolcs Szőke", "LB", 28], ["Barnabás Varga", "ST", 31]], "Debrecen": [["Ádám Varga", "CM", 27], ["Dániel Szécsi", "CB", 28]], "Újpest": [["Kristóf Polgár", "GK", 22]], "Qarabağ": [["Abdellah Zoubir", "LW", 34], ["Leandro Andrade", "RW", 29], ["Marko Janković", "CM", 30], ["Kady Borges", "CAM", 30], ["Elvin Cafarquliyev", "LB", 36], ["Bádavi Huseynov", "CB", 32], ["Qara Qarayev", "CB", 32], ["Olavio Juninho", "CM", 32], ["Camilo Duran", "CAM", 30]], "Sabah": [["Ricardo Fernandes", "GK", 32], ["Yuri Vieira", "CM", 28], ["Pedro Henrique", "ST", 29]], "Neftçi": [["Haghverdi Sadigov", "GK", 35], ["Emmanuel Ndukwe", "ST", 26], ["Rahil Mammadov", "LW", 28]] };
 Object.assign(EXTRA_X, { "Qarabağ": [["Shakhruddin Magomedaliyev", "GK", 31], ["Martin Zlomislić", "GK", 24], ["Matheus Silva", "CB", 24], ["Bence Várkonyi", "CB", 33], ["Bruno Langa", "LB", 26], ["Behlul Mustafazade", "RB", 26], ["Čebrails Makreckis", "CB", 24], ["Jérémie Gnali", "CB", 23], ["Elvin Cafarguliyev", "CB", 23], ["Badavi Guseynov", "CB", 23], ["Marko Janković", "CM", 23], ["Jaly Mouaddib", "CDM", 29], ["Joni Montiel", "CAM", 27], ["Reda Khadra", "CM", 29], ["Kady Borges", "CM", 25], ["Oleksiy Kashchuk", "CDM", 30], ["Hikmat Jabrayilzade", "CM", 24], ["Diego Rosa", "CDM", 25], ["Pedro Bicalho", "CAM", 22], ["Samuel Lobato", "CM", 23], ["Zakaria Sawo", "ST", 27], ["Taofeek Ismaheel", "LW", 22], ["Musa Qurbanlı", "RW", 27], ["Renaldo Cephas", "ST", 32]], "Sabah": [["Nijat Mehbaliyev", "GK", 28], ["Stas Pokatilov", "GK", 30], ["Amin Seydiyev", "CB", 23], ["Steve Solvet", "CB", 27], ["Rahman Dashdamirov", "LB", 33], ["Tellur Mutallimov", "RB", 23], ["Godfred Boakye", "CB", 28], ["Tymoteusz Puchacz", "CB", 22], ["Ygor Nogueira", "CB", 24], ["Andrey Santos", "CB", 25], ["Akim Zedadka", "LB", 32], ["Abdulakh Khaybulayev", "CM", 31], ["Umarali Rakhmonaliev", "CDM", 30], ["Khayal Aliyev", "CAM", 23], ["Aleksey Isayev", "CM", 33], ["Kaheem Parris", "CM", 28], ["Ivan Lepinjica", "CDM", 27], ["Joy-Lance Mickels", "CM", 26], ["Veljko Simić", "CDM", 29], ["Zinédine Ould Khaled", "CAM", 30], ["Jesse Sekidika", "CM", 28], ["Pavol Šafranko", "ST", 24], ["Aaron Malouda", "LW", 31], ["Stephen Ende", "RW", 22], ["Timilehin Oluwaseun", "ST", 33], ["Orphé Mbina", "ST", 33]], "Neftçi": [["Emil Balayev", "GK", 27], ["Rza Jafarov", "GK", 23], ["Rufat Abbasov", "CB", 27], ["Igor Ribeiro", "CB", 29], ["Elvin Badalov", "LB", 26], ["Murad Khachayev", "RB", 29], ["Moustapha Seck", "CB", 25], ["Andreaw Gravillon", "CB", 24], ["Falaye Sacko", "CB", 26], ["Sessi D'Almeida", "CM", 26], ["Emil Safarov", "CDM", 27], ["Emin Mahmudov", "CAM", 26], ["Freddy Vargas", "CM", 31], ["Alen Skribek", "CM", 24], ["Ifeanyi Mathew", "CDM", 27], ["Gustavo Klismahn", "CM", 28], ["Denzel Jubitana", "CDM", 24], ["Dragoljub Savić", "CAM", 31], ["Breno Almeida", "CM", 26], ["Andriy Shtohrin", "CM", 25], ["Vicko Ševelj", "CDM", 33], ["Adeleke Akinyemi", "ST", 27], ["Ľubomír Tupta", "LW", 30], ["Bassala Sambou", "RW", 32]], "Zira": [["Maycon Cleiton", "GK", 27], ["Aydın Bayramov", "GK", 26], ["Ruan Renato", "CB", 32], ["Ange Mutsinzi", "CB", 27], ["Elchin Alijanov", "LB", 33], ["Issa Djibrilla", "RB", 22], ["Henrique", "CB", 30], ["Mehdi Mchakhchekh", "CB", 30], ["Dimitri Legbo", "CM", 29], ["Hacıağa Hacılı", "CDM", 28], ["İsmayıl İbrahimli", "CAM", 22], ["Giorgi Papunashvili", "CM", 30], ["Aykhan Guseynov", "CM", 29], ["Ktatau", "CDM", 26], ["Vierinha", "CM", 28], ["Guima", "CDM", 23], ["Damaine Smith", "CAM", 23], ["Chris Digbeu", "CM", 30], ["Eren Aydın", "ST", 25], ["Davit Volkovi", "LW", 26], ["Bayéré Junior Loué", "RW", 27], ["Yegor Bogomolsky", "ST", 31]], "Sumgayit": [["Jeimes", "GK", 24], ["Aftandil Arikhov", "GK", 28], ["Hojjat Haghverdi", "CB", 29], ["Easah Suliman", "CB", 22], ["Renan Santana", "LB", 32], ["Nihad Ahmedzade", "RB", 22], ["Aykhan Süleymanly", "CB", 33], ["Thiago Almeida", "CB", 28], ["Kanan Feyziyev", "CB", 26], ["Nadir Orujov", "CB", 32], ["Keffel", "LB", 23], ["Sabuhi Abdullazade", "CM", 26], ["Ronaldo Vásquez", "CDM", 32], ["Roi Kahat", "CAM", 26], ["Emil Mustafayev", "CM", 28], ["Cedric Badolo", "CM", 32], ["Lucas Black", "CDM", 31], ["Trésor Mossi", "CM", 32], ["Ruslan Aliyev", "CDM", 24], ["Masaki Murata", "CAM", 22], ["Rustam Akhmedzade", "ST", 32], ["Jeam", "LW", 31], ["Mamady Bangré", "RW", 30], ["Vüsal Pashayev", "ST", 33]], "Araz Naxçıvan": [["Arthur", "GK", 23], ["Tarlan Ahmadli", "GK", 25], ["Luka Dumančić", "CB", 27], ["Bruno Franco", "CB", 22], ["Issouf Paro", "LB", 27], ["Rashad Hasanov", "RB", 28], ["Omar Buludov", "CB", 29], ["Bojan Letić", "CB", 28], ["Patrick Andrade", "CM", 22], ["Rövlan Muradov", "CDM", 29], ["Mustafa Ahmadzada", "CAM", 29], ["Qabil Alizada", "CM", 32], ["Alberto Fernández", "CM", 32], ["Ceyhun Nuriyev", "CDM", 30], ["Mamadou Kané", "CM", 31], ["Nihat Mehralıyev", "CDM", 32], ["Alejandro Herrera", "CAM", 22], ["Agadadash Salyanski", "ST", 33], ["Charles Boli", "LW", 24], ["Mohamed Mara", "RW", 27], ["Ulvi Isgandarov", "ST", 24], ["Sudi Abdallah", "ST", 33], ["Ibrahim Piriyev", "ST", 22]], "Kapaz": [["Mammad Hüseynov", "GK", 24], ["Yusif İmanov", "GK", 25], ["Elgün Bayramov", "GK", 26], ["Mate Abuladze", "CB", 28], ["Rauf Hüseynli", "CB", 23], ["Ehtiram Şahverdiyev", "LB", 23], ["Adama Fofana", "RB", 26], ["Umid Samadov", "CB", 24], ["Magsad Isayev", "CB", 29], ["Diogo Verdasca", "CB", 32], ["Arzu Atakishiyev", "CB", 23], ["Camal Cafarov", "CM", 26], ["Veysal Rzayev", "CDM", 22], ["Ryonosuke Ohori", "CAM", 25], ["Rahman Hajiyev", "CM", 33], ["Mahamadou Ba", "CM", 32], ["Elcan Abilov", "CDM", 23], ["Farid Kalantarov", "CM", 25], ["Olawale Onanuga", "CDM", 24], ["Donald Dongo", "CAM", 31], ["Farid Nabiyev", "CM", 28], ["Şakir Seyidov", "CM", 31], ["Ali Samadov", "CDM", 32], ["Pachu", "ST", 23], ["Cavad Karimov", "LW", 26], ["Sadiq Shafiyev", "RW", 27]], "Turan Tovuz": [["Mehman Haciyev", "CM", 24], ["Diogo Balau", "CDM", 22]], "Şamaxı": [["Edqar Adilkhanov", "CM", 28], ["Ricardo Apolinário", "CDM", 27], ["Abdullahi Shuaibu", "ST", 32], ["Abdulla Seyidahmadov", "CAM", 30], ["Habib Ismayilov", "CB", 26], ["Oruc Mammadov", "CB", 26], ["Ugur Cahangirov", "CM", 32]], "Gabala": [["Salihu Nasiru", "ST", 30], ["Shahin Shahniyarov", "CM", 29], ["Nicat Aliyev", "CB", 24], ["Isaac Amoah", "LW", 25], ["Qadir Ramazanov", "CB", 31], ["Ziya Shakarkhanov", "CDM", 26], ["Farid Isgandarov", "CAM", 27], ["Elnur Mustafayev", "CM", 23], ["Eshqin Ahmadov", "LB", 33], ["Prince Owusu", "RW", 23], ["Salman Alasgarov", "RB", 33], ["Nuqay Rashidov", "CM", 24], ["Paulo Quimbila", "CB", 22], ["Suleyman Damadayev", "CDM", 30], ["Habib Hushanov", "CB", 31]] });
+/* TFF 1. Lig 2026-27 gerçek kadrolar (Kasım 2026) */
+Object.assign(EXTRA_X, {"Antalyaspor":[["Yılmaz","CB",27],["Sinik","RW",27],["Özkan","GK",26],["Paal","LB",29],["Balcı","RB",26],["Šarić","CM",29],["Ceesay","CDM",25],["Sağat","ST",30],["Nzaba","CB",24],["Karakoç","LB",24],["Safouri","CM",31],["Yiğiter","GK",26],["Kocaman","CB",23],["Beyaz","LW",23],["Yalçın","CM",32],["Gueye","ST",23],["Yeşilyurt","CB",33],["Dikmen","CDM",33],["Pedrinho","CM",33],["van de Streek","CM",33],["Pseftis","GK",23],["da Costa","ST",35],["Chehaima","CAM",20],["Vural","LB",38],["Sarı","RB",38],["Ensar","CB",19],["Ürkmez","CM",19],["Topdemir","RW",19],["Şimşek","LW",19]],"Bandırmaspor":[["Bekleviç","GK",27],["Ülgen","RB",27],["Kehinde","ST",28],["Bekaroğlu","CB",29],["Liço","CM",26],["Gümüşkaya","CM",25],["Donertas","CAM",25],["Biler","CB",24],["Türkmen","CM",24],["Özbek","CM",23],["Kocatürk","CB",22],["Aydın","CB",22],["Bilgiç","RB",34],["Mulumba","CDM",34],["Genç","LW",21],["Kulbilge","GK",23],["Lima","LB",35],["Ayhan","RW",20],["Bruno","ST",35],["Dilek","LW",20],["Burgaz","LB",20],["Alkan","GK",37],["Çinemre","CM",19],["Namatane","CDM",19],["Seck","ST",19],["Badji","RW",19],["Midilic","CB",19],["Gürsel","CB",19]],"Batman Petrolspor":[["Mert","CB",27],["Artan","RB",27],["Aydoğan","CM",29],["Pedrinho","CM",29],["Cissokho","CDM",26],["Benny","RW",26],["Biron","ST",29],["Córdova","ST",29],["Imeri","ST",26],["Subaşı","LB",30],["Altıparmak","LW",25],["Tetik","GK",31],["Çağıran","CAM",31],["Dória","CB",32],["Sipahioglu","CB",23],["Jin-Ho","CM",23],["Yaldır","CDM",23],["David","LW",22],["Akbaba","GK",31],["Gürbulak","CM",34],["Gurylev","LB",21],["Albayrak","CB",35],["Bozardic","CB",20],["Gormus","RB",20],["Karadeniz","CM",36],["Isik","CB",18]],"Bodrum FK":[["D. Sousa","GK",28],["Aytemur","CB",30],["Kaplan","LB",25],["Loshaj","CM",30],["A. Aslan","CM",25],["Providence","CM",25],["Apaydın","LB",24],["Yavuzay","RB",24],["Fakılı","CM",24],["Yılmaz","CB",22],["Ajeti","CB",33],["Erdilman","CM",22],["Bilsel","CAM",22],["Obekpa","CM",22],["Andrade","ST",33],["Türk","ST",22],["Tosun","GK",24],["Cruz","CM",21],["Sertkaya","CDM",21],["Aboubakar","LW",34],["Tarim","CB",21],["Arslan","CM",20],["Gashijan","CM",20],["Koc","CM",20],["Başkan","CDM",20],["Kayaarasi","ST",20],["Demir","GK",20],["B. Aslan","CM",19],["Cengizer","CM",19]],"Boluspor":[["Aderinola","CDM",28],["Tafas","GK",26],["Cuesta","CB",26],["Arguello","CB",26],["Rivas","ST",29],["Escobar","ST",29],["Cirak","CB",25],["Esendemir","LB",25],["Çakmak","LW",25],["Metin","CB",24],["Topcu","CM",24],["Mert","CM",31],["Korkmaz","CM",24],["Polat","ST",24],["Ozkayimoglu","LW",24],["Göçmen","RB",23],["Kırım","CB",33],["Yunuszada","RB",33],["Çaylı","CAM",22],["Özdemir","GK",31],["Ozkan","GK",24],["Uğurlu","CB",21],["Yunuszade","LB",34],["Artuç","CDM",21],["Kaçmaz","CM",20],["Diaz","CM",20],["Dursun","CM",20],["Saygı","CB",19]],"Bursaspor":[["Kıvanç","GK",28],["Berişbek","RB",27],["Elitim","CDM",27],["Lincoln","CAM",28],["Ersoy","CB",29],["Babacan","CB",29],["Boutrah","CAM",26],["Gültekin","ST",26],["Bayramov","LB",25],["Yayıkcı","CB",30],["Aydoğan","CM",30],["Ịheanachọ","ST",30],["Akcan","CDM",24],["Baker","RW",31],["Gok","LB",32],["B. Başyiğit","ST",23],["Šaranić","LW",23],["Akbunar","CAM",33],["E. Başyiğit","CB",21],["Yavru","RB",35],["Aydoğdu","CM",35],["Atağ","GK",35],["Maldar","CB",19],["Geldi","LW",19],["Caliskan","CM",18],["Matisli","GK",19]],"Esenler Erokspor":[["Okyar","CM",27],["Janvier","CM",28],["Guèye","LW",27],["Ulaş","CB",29],["Zeqiri","CDM",26],["Kanatsızkuş","ST",29],["Canpolat","GK",25],["Orak","RB",25],["Coban","CM",30],["Samudio","ST",30],["Öztürk","CB",31],["Bilazer","RB",31],["Niyaz","CM",31],["Kaçar","CM",32],["Buljubašić","CM",22],["Yazgan","CDM",34],["Erdoğan","CAM",34],["Faye","ST",21],["Çetin","GK",23],["Claro","CB",35],["Kaş","CB",35],["Kanga","CM",36],["Demir","GK",20],["Ozyurt","ST",18],["Tekin","CB",17]],"Karagümrük":[["Şen","GK",27],["Civelek","CB",30],["Toköz","CDM",30],["Verde","ST",30],["Sarıkaya","RB",24],["Kurukalıp","LB",24],["Biraschi","CB",32],["Yalçın","CB",32],["B. Ersoy","CB",23],["Çınar","LB",23],["Siopis","CDM",32],["Çukur","RW",23],["Nukan","CB",33],["Doh","CM",22],["Akbaba","CAM",34],["Kalayci","ST",21],["Pešić","LW",34],["Baskale","CM",20],["Esen","CM",20],["Tosun","ST",35],["Silvestri","GK",35],["Kadioglu","RB",19],["Ahmed","LW",19],["Onogo","CDM",18],["Kone","ST",18],["Kalpaklı","ST",17],["Evli","GK",17]],"Iğdır FK":[["Asan","RB",27],["Gönül","LB",29],["Crociata","CM",29],["Tepe","GK",25],["Selvi","LB",25],["Erdoğan","CDM",30],["Hotić","CM",31],["Kaya","CAM",31],["Kouagba","CB",32],["Karabey","RB",23],["Afena-Gyan","CM",23],["Camara","ST",23],["Moğultay","CB",22],["Terzi","CB",22],["Şenyurt","CM",22],["Tanque","ST",33],["Karataş","GK",24],["A. Öztürk","CB",34],["Çolak","ST",21],["Sihlaroğlu","CDM",21],["Bacuna","CM",35],["Gürler","CM",35],["Saritas","LW",20],["Szumski","GK",34],["Caliskan","CM",19],["Yilmaz","LW",19],["Kose","CB",18]],"Kayserispor":[["Kemaloğlu","CM",28],["Sağlam","CM",28],["Dulca","CM",27],["Akpinar","CAM",27],["Şen","LB",26],["Hasani","ST",29],["Tabidze","CB",30],["Özer","CB",30],["A. Burak","CB",30],["Bennasser","CDM",30],["Keser","ST",30],["Çağlayan","LW",30],["Seferi","LW",30],["Güler","CB",31],["Gockan","CB",24],["M. Akpınar","CM",24],["Kurt","CDM",31],["Moreno","RW",31],["Brenet","RB",32],["Radu","ST",23],["Katongo","RB",22],["Camará","CM",22],["Arıkan","LB",21],["Uçar","RB",35],["Hayvali","CM",20],["Değirmenci","GK",37],["Cihan","CB",19],["Yalçi","GK",19],["Donmezer","GK",18]],"Keçiörengücü":[["Develi","CDM",27],["Çelik","CB",29],["Aksu","LB",29],["Ezeh","ST",29],["Satılmış","GK",30],["Luş","LB",25],["Ayaydin","CM",25],["Bahadır","CB",24],["Nascimento","CB",31],["Çalışkan","CB",24],["Keskin","RB",24],["Karaogul","CDM",24],["Ayan","CAM",24],["Gürdal","RB",23],["Jefferson","CM",32],["Taşbakır","CM",23],["Demirel","LW",23],["Metin","CB",22],["Nabian","ST",22],["Edumondo","CM",21],["Fofana","CM",34],["Roshi","CAM",35],["Akdağ","CDM",35],["Yilmaz","CM",20],["Duman","CM",20],["Erdoğan","GK",22],["Yildiz","GK",22],["Diouf","ST",38],["Basak","CM",19]],"Manisa FK":[["Karakuş","GK",28],["Çankaya","CB",28],["Benrahou","RW",27],["Anziani","CDM",27],["Sylla","ST",26],["Lindseth","CM",30],["Yurdakul","CM",25],["Talum","CM",24],["Yayli","GK",26],["Inal","CB",22],["Hérelle","CB",34],["Touré","CDM",34],["Güreler","LB",35],["Tibukoglu","CB",20],["Kaynak","LB",19],["Ibik","CB",18],["Kahraman","ST",18]],"Mardin 1969":[["Dimitrov","LW",28],["Wilks","RW",27],["Teklić","CM",27],["Sengul","CB",26],["Alıcı","CB",29],["Çetin","CM",26],["Balat","CM",29],["Alhassan","CDM",26],["Taşkan","LW",26],["Yardımcı","CB",25],["Denić","CM",30],["Kabak","CM",25],["Aydın","CAM",25],["Taşdemir","LB",31],["Doğan","LB",24],["Ülük","ST",24],["Yildirim","ST",24],["Kardeşler","GK",32],["Gezer","CB",32],["Kayode","ST",33],["Erol","CDM",21],["Kahveci","GK",34],["Korkmaz","RB",19],["Karslioglu","CB",18]],"Muğlaspor":[["Matur","LB",27],["Dilli","CM",28],["Balıkçı","CM",28],["Kılıçarslan","GK",29],["Diarra","RW",26],["Nahırcı","CM",26],["Güneren","CM",26],["Camaj","ST",29],["A. Engin","RB",30],["Çelhaka","CM",25],["Sissoko","ST",30],["Furat","RW",25],["B. Bulut","CM",24],["Avramovski","ST",31],["Barak","LB",23],["Ceylan","RB",23],["Del Pino","CB",32],["Bulut","CAM",23],["Uzunoglu","LW",23],["Yilmaz","CB",22],["Kazmaz","CB",22],["Osundina","ST",22],["Sol","ST",33],["Fidan","CB",21],["Yıldırım","LW",21],["Irturk","CDM",21],["Ekiz","CDM",20],["Ekinci","GK",22],["Gebecelioglu","GK",21]],"Pendikspor":[["Soldo","CB",28],["Abifade","LB",27],["Karadeniz","CM",27],["Kiprit","LW",27],["Yuvakuran","GK",29],["Sülüngöz","CB",30],["Kalafat","RB",25],["Uğur","CAM",25],["Hrelja","RW",25],["Doğan","CB",24],["Yeşil","CM",24],["Gökçe","RB",23],["Clarke-Harris","ST",32],["Koyuncu","GK",30],["Özkaya","CB",22],["Safin","CM",22],["Yildirim","CM",22],["Özdemir","CDM",33],["Šušak","ST",22],["Başsan","RW",34],["Demiroğlu","ST",21],["Thuram","LW",35],["Fomujang","LB",20],["Tekdal","CB",36],["İnce","CB",19],["Pekdemir","CM",19],["Gültekin","CDM",19],["Dadük","GK",18]],"Sarıyer":[["Erdi Dikmen","CB",29],["Dogan Davas","CM",29],["Tunahan Ergul","CM",26],["Marcos Silva","CAM",29],["Hasan Emre Yesilyurt","CDM",26],["Baris Alici","ST",29],["Eren Karadag","RW",26],["Kaan Arslan","CB",25],["Emeka Eze","ST",30],["Batuhan Kor","LW",25],["Furkan Gedik","ST",24],["Mamadou Thiam","LW",31],["Ahmet Gocen","GK",23],["Joseph Attamah","CB",32],["Cebrail Karayel","RB",32],["Esref Korkmazoglu","LB",32],["Andre Poko","CM",33],["Uzeyir Ergun","CB",34],["Hasan Kayali","RB",21],["Mahmut Yucel","CDM",20],["Furkan Akyuz","GK",21],["Efecan Karaca","RW",37],["Caner Osmanpasa","LB",38],["Ibrahim Sehic","GK",38],["Stann Dalo","ST",18],["Emirhan Ozkan","CM",17],["Yagiz Sen","CM",17]],"Sivasspor":[["Erdoğan","CB",28],["M. Çelik","CB",26],["Yildirim","CB",29],["Kesgin","CM",26],["Manaj","ST",29],["Kapacak","ST",26],["Ethemi","ST",29],["Bakırbaş","GK",30],["Tuzlacik","CB",25],["Y. Çelik","CM",30],["Charisis","CDM",31],["Mohammed","CM",24],["Kavrazlı","RW",24],["Paluli","RB",32],["Fidan","CM",23],["Özdamar","CB",33],["Albayrak","RB",22],["Appindangoyé","CB",34],["Çiftçi","LB",34],["Duodu","ST",21],["Kefkir","LB",20],["Ceesay","RW",20],["Gökay","LW",20],["Amilton","LW",37],["Vural","GK",36],["Aksoy","CDM",19],["Gulec","CM",19],["Ala","CAM",19],["Erdusun","GK",19]],"Vanspor":[["Damlu","GK",27],["Kökçü","CM",28],["Çiftçi","CDM",28],["Özcan","CM",28],["Genç","LB",26],["E. Aytun","RB",26],["Yenne","CM",26],["Özhan","CM",26],["Bardhi","CM",29],["Yiğiter","CAM",26],["Alhaft","ST",29],["Hanalp","RB",30],["Maniş","CM",25],["Aytun","RW",25],["Živković","RW",30],["de Oliveira","LW",25],["Oularé","CB",24],["İşçiler","CB",31],["A. de Oliveira","ST",24],["Seven","CB",23],["Davarcioglu","LW",23],["Khan","CM",22],["Sever","ST",22],["Bingöl","CB",34],["Usta","CDM",21],["Uysal","GK",32],["Satici","LB",20],["Osmanoğlu","CB",36],["İmat","GK",20]],"Ümraniyespor":[["Köklü","GK",28],["Gedik","LB",27],["Blanco","CM",27],["Hostikka","CM",29],["Babacan","CM",26],["Aydoğan","CAM",29],["Eser","CB",25],["Çakır","CB",25],["Öksüz","CB",30],["Đokanović","CM",25],["Yaşar","CB",31],["Yıldırım","RB",31],["Şen","CM",24],["Parmak","CDM",31],["Taşçı","RW",24],["Göksu","CM",33],["Bostan","ST",22],["Kartal","CB",21],["Kosoko","ST",21],["Soukou","ST",34],["Glumac","CB",35],["Yilmaz","CM",20],["B. Yılmaz","CDM",20],["Cengiz","RB",20],["Ersunar","GK",22],["Koita","LW",36],["Topaloğlu","GK",34],["Otugo","CM",19],["Yüksel","LB",19]],"İstanbulspor":[["Duhaney","CB",28],["Şahan","CB",27],["Iliev","CM",27],["Krstovski","LW",28],["Tutar","GK",29],["Aydın","CM",26],["Seçgin","CAM",26],["Tultak","CB",25],["Uzunhan","LB",25],["Nizam","ST",25],["Özer","LB",24],["Dayakli","CM",24],["Temel","CM",24],["Sol","ST",24],["Dogan","GK",26],["Ologo","CB",23],["Sönmez","CM",32],["Dağaşan","RB",22],["Kara","CM",33],["Sarıalioğlu","CDM",22],["Phellipe","ST",22],["Fall","CM",34],["Sahin","CB",20],["Cham","LW",20],["Serbest","GK",21],["Mendy","CB",19],["Tuncer","CB",19],["İslamoğlu","RB",19],["Duymaz","CDM",19]]});
 LG.forEach(l => { const R = DATA.real[l.id].map(c => { const o = c.p.map(x => x[3]).sort((a, b) => b - a).slice(0, 14); const a = c.a || 0; return { name: c.n, str: Math.round(o.reduce((x, y) => x + y, 0) / o.length) + 1 + a, a, real: c.p }; }); const F = (DATA.fill[l.id] || []).map(([n, s]) => ({ name: n, str: s, x: EXTRA_X[n] })); l.teams = R.concat(F); });
 const ALLTEAMS = LG.flatMap(l => l.teams.map(t => t.name));
 const NP = {
@@ -13803,8 +13814,8 @@ function createMatch(H, A, o) {
     }
     function rc() {
         const rh = curR(0, M.m), ra = curR(1, M.m), mh = MENT[ment[0]], ma = MENT[ment[1]], ah = formAdj(H), aa = formAdj(A);
-        lh = clamp(1.25 + (rh.att - ra.def + ah - aa) * .04 + (rh.mid - ra.mid) * .015 + (o.neu ? .0 : .24), .15, 4.2) * mh.a * ma.c;
-        la = clamp(1.0 - (o.neu ? 0 : .08) + (ra.att - rh.def + aa - ah) * .04 + (ra.mid - rh.mid) * .015, .15, 4.0) * ma.a * mh.c;
+        lh = clamp(1.25 + (rh.att - ra.def + ah - aa) * .04 + (rh.mid - ra.mid) * .015 + (o.neu ? .0 : .12), .15, 4.2) * mh.a * ma.c;
+        la = clamp(1.0 - (o.neu ? 0 : .03) + (ra.att - rh.def + aa - ah) * .04 + (ra.mid - rh.mid) * .015, .15, 4.0) * ma.a * mh.c;
         lh = Math.max(.1, lh - .08);
         la = Math.max(.1, la - .08);
         pm = Math.round(clamp(50 + (rh.mid - ra.mid) * 1.6 + (mh.a - ma.a) * 8 + (o.neu ? 0 : 4) + TACP[TC[0].pass].pm + TACR[TC[0].press].pm - TACP[TC[1].pass].pm - TACR[TC[1].press].pm + TACX.line[TC[0].line].pm - TACX.line[TC[1].line].pm + FIT[0] - FIT[1], 28, 72));
@@ -14179,16 +14190,22 @@ function createMatch(H, A, o) {
             M.ph.i = i;
             M.ph.fk = 1;
         }
-        const r = Math.random();
-        if (r < .42) {
+        const fx = clamp(50 + (Math.random() - .5) * 72, 12, 88), fy = 17 + Math.pow(Math.random(), 1.15) * 38;
+        const dist = Math.hypot((fx - 50) * .68, fy * 1.05), fS = subA(tk, 'Frikik');
+        const pd = clamp((34 - dist) / 14, 0, 1) * clamp(.3 + (fS - 55) / 45, .2, 1), r = Math.random(), dm = Math.round(dist);
+        if (r < pd) {
             st.fks[i]++;
-            cm.push({ m, t: nm[i], s: sn(tk.n) + ' serbest vuruşta topun başında, direkt kaleyi düşünüyor' });
+            cm.push({ m, t: nm[i], s: sn(tk.n) + ' serbest vuruşta topun başında, ' + dm + ' metreden direkt kaleyi deniyor' });
             doShot(i, op, m, f, { sit: 'fk', shooter: tk, cr: null });
+            if (M.ph && M.ph.m === m && M.ph.kind === 'fk')
+                M.ph.fkp = [fx, fy];
         }
-        else if (r < .78) {
+        else if (dist <= 48 ? Math.random() < .8 : Math.random() < .45) {
             if (Math.random() < .34) {
-                cm.push({ m, t: nm[i], s: sn(tk.n) + ' serbest vuruşu ceza sahasına ortaladı' });
+                cm.push({ m, t: nm[i], s: sn(tk.n) + ' ' + dm + ' metreden serbest vuruşu ceza sahasına ortaladı' });
                 doShot(i, op, m, f, { sit: 'hd', cr: tk });
+                if (M.ph && M.ph.m === m && M.ph.kind === 'hd')
+                    M.ph.fkc = [fx, fy];
             }
             else
                 cm.push({ m, t: nm[i], s: sn(tk.n) + ' serbest vuruşu ortaladı, savunma uzaklaştırdı' });
@@ -14220,7 +14237,7 @@ function createMatch(H, A, o) {
         st.xg[i] += .76;
         const pg = clamp(.78 + (subA(p, 'Penaltı') - 72) * .005 + (subA(p, 'Soğukkanlılık') - 70) * .002 - (gk ? (subA(gk, 'Penaltı kurtarma') - 70) * .004 : 0), .55, .93), pk = Math.random() < pg;
         let res = pk ? 'g' : (Math.random() < .62 ? 's' : 'o');
-        M.ph = { i, d: 1, ev: pk ? 'g' : 's', sh: p, res: res, pen: 1, kind: 'pen', m };
+        M.ph = { i, d: 1, ev: pk ? 'g' : 's', sh: p, res: res, pen: 1, kind: 'pen', m, vk: vic ? X[i].indexOf(vic) : -1, dk: dfn ? X[op].indexOf(dfn) : -1, hand: hand ? 1 : 0 };
         if (det) {
             const r = rec(p, i, 0);
             r.sh++;
@@ -14264,13 +14281,14 @@ function createMatch(H, A, o) {
         const hp = Math.random() * 100 < pm, pi = hp ? 0 : 1;
         M.pp[pi]++;
         M.ph = { i: pi, d: Math.random() * .85, ev: null };
+        const CALM = (m === 1 || m === 46) ? 0 : 1; /* devre başı: önce oyun kurulsun, olay olmasın */
         for (let i = 0; i < 2; i++) {
             const op = 1 - i, f = fac(i);
             // şut (v15)
-            if (Math.random() < S[i] / 90 * f * SKF)
+            if (CALM && Math.random() < S[i] / 90 * f * SKF)
                 doShot(i, op, m, f, null);
             // pres kazanımı
-            if (TC[i].press === 'high') {
+            if (CALM && TC[i].press === 'high') {
                 let bs = 0, bc = 0;
                 X[op].forEach(q => { if (q && (q.pos === 'GK' || q.pos === 'CB')) {
                     bs += subA(q, 'Kısa pas');
@@ -14285,13 +14303,13 @@ function createMatch(H, A, o) {
                 }
             }
             // korner
-            if (Math.random() < CORP * clamp(S[i] / 12, .55, 1.6) * Math.sqrt(f))
+            if (CALM && Math.random() < CORP * clamp(S[i] / 12, .55, 1.6) * Math.sqrt(f))
                 corner(i, op, m, f, false);
             // penaltı
-            if (Math.random() < .0012 * f * Math.sqrt(rf))
+            if (CALM && Math.random() < .0012 * f * Math.sqrt(rf))
                 penalty(i, op, m, f);
             // faul ve kartlar
-            if (Math.random() < .118 * rf) {
+            if (CALM && Math.random() < .118 * rf) {
                 st.fo[i]++;
                 const p = pickW(X[i], WFOUL, null, q => rw('fo')(q) * Math.pow(subA(q, 'Agresiflik') / 70, 2));
                 if (p) {
@@ -14353,6 +14371,30 @@ function createMatch(H, A, o) {
                         }
                         rc();
                     }
+                }
+            }
+            // AI dinamik taktik (v175): rakip teknik direktör skora/kırmızı karta göre oyunu değiştirir
+            if (T[i] !== U() && (m === 52 || m === 63 || m === 72 || m === 80 || m === 86)) {
+                const mg = (typeof G !== 'undefined' && G && G.mgrs && G.mgrs[T[i].name]) || null, q = mg && mg.q ? mg.q : 55, sty = mg && mg.st ? mg.st : 'bal';
+                const d = sc[i] - sc[op], skill = clamp((q - 30) / 62, 0, 1), up = reds[op] - reds[i];
+                let want = null;
+                if (d < 0 || (d === 0 && up > 0))
+                    want = 'att';
+                else if (d > 0 && m >= 63)
+                    want = 'def';
+                else if (d === 0 && m >= 72 && (T[i].base || 60) >= (T[op].base || 60))
+                    want = 'att';
+                if (up < 0 && d >= 0)
+                    want = 'def';
+                if (want === 'def' && sty === 'att' && d < 2)
+                    want = 'bal';
+                if (want === 'att' && (sty === 'def' || sty === 'cnt') && d > -2)
+                    want = 'bal';
+                if (want && ment[i] !== want && Math.random() < .35 + .6 * skill) {
+                    ment[i] = want;
+                    rc();
+                    const who = mg && mg.n ? mg.n : 'Teknik direktör';
+                    cm.push({ m, t: nm[i], s: T[i].name + ' teknik direktörü ' + who + ' oyunu değiştiriyor: ' + (want === 'att' ? 'öne çıkıp hücum ediyor' : want === 'def' ? 'geri çekilip sonucu korumaya alıyor' : 'dengeyi sağlıyor') });
                 }
             }
             // taktik değişiklik (otomatik)
@@ -15026,6 +15068,13 @@ function lvTarget(i, k, t) {
             return [clamp(o[0], 2, 98), clamp(o[1], 2, 98), o[2] || 1];
     }
     let spd = 1;
+    if (!LV.kop && A.bs && A.bs.mode === 'carry' && A.bs.i === i && A.bs.k === k && sl !== 'GK') {
+        /* topu taşıyan oyuncu yavaşça ileri sürer (sürekli akış) */
+        const fw = i === LV.mine ? -1 : 1;
+        y = clamp(y + fw * 4.5, 4, 96);
+        x += (50 - x) * .04;
+        spd = 1.12;
+    }
     if (!LV.kop) {
         const b = A.b;
         if (sl === 'GK') {
@@ -15231,7 +15280,7 @@ function lvReplay(label, span, opt) {
         if (fr.length < 8)
             return false;
         LV.rp = { fr, t0: performance.now(), sp: opt.sp || (LV.spd >= 3 ? .4 : .5), label, tot: fr[fr.length - 1].t - fr[0].t };
-        LV.state = 'replay';
+        LV.state = 'replay'; ['lvcap','tvcap'].forEach(id=>{const e=document.getElementById(id); if(e){e.classList.remove('on'); e.textContent='';}});
         clearTimeout(LT);
         if (opt.off !== undefined) {
             lvOffShow(opt.off);
@@ -15283,12 +15332,12 @@ function lvRpStep(ts) {
         l.textContent = rp.label; const bar = e.querySelector('i'); if (bar)
         bar.style.width = Math.min(100, (t - fr[0].t) / rp.tot * 100) + '%'; });
 }
-function lvRpEnd() { LV.rp = null; ['lvrp', 'tvrp'].forEach(id => { const e = document.getElementById(id); if (e)
+function lvRpEnd() { const aft = LV.after; LV.after = null; LV.rp = null; ['lvrp', 'tvrp'].forEach(id => { const e = document.getElementById(id); if (e)
     e.classList.remove('on'); }); const o = document.getElementById('lvoff'); if (o) {
     o.classList.remove('on');
     o.classList.remove('hold');
 } LV.state = 'play'; if (LV.A)
-    LV.A.t = 0; clearTimeout(LT); LT = setTimeout(lvLoop, 350); }
+    LV.A.t = 0; clearTimeout(LT); if (aft) { aft(); return; } LT = setTimeout(lvLoop, 350); }
 function lvBanner(txt, sub) { const g = document.getElementById('lvgb'); if (!g)
     return; g.textContent = txt; g.classList.remove('on'); void g.offsetWidth; g.classList.add('on'); }
 function lvLoop() {
@@ -15332,34 +15381,54 @@ function lvStep() {
         (LV.mom = LV.mom || []).push({ m: M.m, i: ph.i, v: ph.ev ? (ph.res === 'g' ? 2.6 : 1.6) : .25 + (ph.d || 0) * .9, g: ph.ev === 'g' && ph.res === 'g' });
     }
     catch (e) { }
-    const ev = M.ph.ev, base = LSPD[LV.spd], seq = lvSeq(), delay = base * (ev ? 2.1 : 1) * (seq.long || 1) * ((M.ph.var || M.ph.off) ? 1.35 : 1);
+    const ev = M.ph.ev, base = LSPD[LV.spd], seq = lvSeq(), delay = base * (ev ? 2.1 : 1.4) * (seq.long || 1) * ((M.ph.var || M.ph.off) ? 1.35 : 1);
     const mn = document.getElementById('lvm');
     if (mn)
         mn.textContent = lvMin(M);
     const W = seq.reduce((a, s) => a + (s.w || 1), 0) || 1, T = delay * .85;
-    let acc = 0;
-    seq.forEach(st => { const sd = T * (st.w || 1) / W; setTimeout(() => lvApply(st, sd), acc); acc += sd; });
     const goal = M.ph.ev === 'g' && M.ph.res === 'g' && !(M.ph.var && M.ph.var.d), scorer = M.ph.i;
+    const sched = (steps, a) => { steps.forEach(st => { const sd = T * (st.w || 1) / W; setTimeout(() => lvApply(st, sd), a); a += sd; }); return a; };
+    const tailFn = off => {
+        setTimeout(() => { if (!LV || LV.M !== M)
+            return; if (goal && !M.done && !(M.half && M.m === 45)) {
+            LV.kop = true;
+            LV.kos = 0;
+            LV.kt = 1 - scorer;
+        } lvUpdate(); if (M.done)
+            finishLive(); }, Math.max(30, delay * .92 - off));
+        if (!LV.noRp) {
+            const p0 = M.ph, pi = p0.i, gl = goal, vr = p0.var, of = p0.off && !p0.ev && Math.random() < .12, sv = p0.ev && p0.res === 's' && Math.random() < .25;
+            if (gl || vr || of || sv) {
+                const lab = vr && vr.d ? 'VAR İNCELEMESİ' : gl ? 'GOL TEKRARI' : of ? 'OFSAYT TEKRARI' : 'KURTARIŞ TEKRARI';
+                setTimeout(() => { if (LV && LV.M === M && !M.done && !(M.half && M.m === 45)) {
+                    const oy = (of || (vr && vr.d && vr.w === 'ofsayt')) ? lvOffScr(pi) : undefined;
+                    lvReplay(lab, delay * 1.05 + 700, { off: oy });
+                } }, Math.max(30, delay * (gl ? .95 : .9) - off));
+            }
+        }
+    };
     if (M.m === 45 && !LV.htDone) {
         LV.htDone = true;
         LV.paused = true;
     }
-    setTimeout(() => { if (!LV || LV.M !== M)
-        return; if (goal && !M.done && !(M.half && M.m === 45)) {
-        LV.kop = true;
-        LV.kos = 0;
-        LV.kt = 1 - scorer;
-    } lvUpdate(); if (M.done)
-        finishLive(); }, delay * .92);
-    if (!LV.noRp) {
-        const p0 = M.ph, pi = p0.i, gl = goal, vr = p0.var, of = p0.off && !p0.ev, sv = p0.ev && p0.res === 's' && Math.random() < .45;
-        if (gl || vr || of || sv) {
-            const lab = vr && vr.d ? 'VAR İNCELEMESİ' : gl ? 'GOL TEKRARI' : of ? 'OFSAYT TEKRARI' : 'KURTARIŞ TEKRARI';
-            setTimeout(() => { if (LV && LV.M === M && !M.done && !(M.half && M.m === 45)) {
-                const oy = (of || (vr && vr.d && vr.w === 'ofsayt')) ? lvOffScr(pi) : undefined;
-                lvReplay(lab, delay * 1.05 + 700, { off: oy });
-            } }, delay * (gl ? .95 : .9));
-        }
+    const cut = (seq.cutIdx > 0 && !LV.noRp && M.ph.pen) ? seq.cutIdx : 0;
+    if (cut) {
+        const endA = sched(seq.slice(0, cut), 0);
+        setTimeout(() => {
+            if (!LV || LV.M !== M || M.done)
+                return;
+            const go = () => { if (!LV || LV.M !== M)
+                return; sched(seq.slice(cut), 0); tailFn(endA); clearTimeout(LT); LT = setTimeout(lvLoop, Math.max(700, delay - endA + (goal ? base * .9 : 0))); };
+            LV.after = go;
+            if (!lvReplay(M.ph.hand ? 'EL POZİSYONU TEKRARI' : 'PENALTI POZİSYONU TEKRARI', endA * 1.1 + 500, {})) {
+                LV.after = null;
+                go();
+            }
+        }, endA + 60);
+    }
+    else {
+        sched(seq, 0);
+        tailFn(0);
     }
     return delay + (goal ? base * .9 : 0);
 }
@@ -15521,6 +15590,19 @@ function lvScene(c) {
     const seq = [], tch = ch => ch.forEach(k => seq.push({ i, k, run: null, w: .7 }));
     const wides = out.filter(isW), pickWide = ex => { const wq = k => { const s = X[k].st; return s ? Math.pow((s[0] * .5 + s[3] * .5) / 70, 2.4) : 1; }, l = wides.filter(k => !ex.includes(k)); return l.length ? wpick(l.map(k => ({ k, w: (/W$/.test(sl(k)) ? 2.2 : 1) * wq(k) }))) : -1; };
     const dn = d => d >= 0 ? sn(M.X[op][d].n) : 'savunmacı';
+    /* hücum yapılarak faul yerine gelinir (v177) */
+    const fkBuild = (fx, fy, ex) => {
+        const vf = out.find(q => q !== ex && q !== gk && /^(ST|CAM|LW|RW|CM)$/.test(sl(q)) && Math.abs(F.xy[q][0] - fx) < 40);
+        if (vf === undefined)
+            return -1;
+        tch(mkChain(2, flOf(vf), [vf]));
+        const d1 = nearOp([fx, fy], []), o1 = {};
+        O(o1, i, vf, [fx, fy + 4], 1.5);
+        if (d1 >= 0)
+            O(o1, op, d1, [fx + (fx < 50 ? 1.2 : -1.2), fy + 5.5], 1.4);
+        seq.push({ i, k: vf, pt: af([fx, fy + 1.2]), run: null, ov: o1, w: 1.0 });
+        return vf;
+    };
     /* çalım: mode cut | wing | lost */
     const dribble = (k, mode) => {
         const x0 = F.xy[k][0], inw = x0 < 50 ? 1 : -1, y0 = clamp(cp(i, k)[1], 36, 54), d = nearOp([x0, y0 - 6], []), o1 = {}, o2 = {}, o3 = {};
@@ -15579,6 +15661,23 @@ function lvScene(c) {
         return -1; const k = X.findIndex(q => q && q.id === id); return k >= 0 && k !== gk ? k : -1; };
     /* ---- olaylı dakikalar ---- */
     if (kS >= 0 && ph.pen) {
+        const vk = ph.vk, dk = ph.dk;
+        if (dk >= 0 && dk !== gko && M.X[op][dk]) {
+            if (ph.hand) {
+                tch(mkChain(2, flOf(kS), [kS]));
+                seq.push({ i: op, k: dk, run: null, w: .9, cap: 'EL İLE OYNADI!' });
+                seq.cutIdx = seq.length;
+            }
+            else if (vk >= 0 && vk !== gk && X[vk]) {
+                const bx = clamp(50 + (Math.random() - .5) * 30, 35, 65), by = 7 + Math.random() * 7, o0 = {};
+                O(o0, i, vk, [bx, by + 1.2], 1.5);
+                O(o0, op, dk, [bx + (bx < 50 ? 1 : -1) * 1.3, by + 2.4], 1.4);
+                tch(mkChain(2, flOf(vk), [vk]));
+                seq.push({ i, k: vk, pt: af([bx, by]), run: null, ov: o0, w: 1.1 });
+                seq.push({ i: op, k: dk, run: null, w: .8, cap: 'CEZA SAHASINDA FAUL!' });
+                seq.cutIdx = seq.length;
+            }
+        }
         const o = {};
         X.forEach((p, k) => { if (!p || k === kS || k === gk)
             return; O(o, i, k, [50 + ((k % 6) - 2.5) * 8.5, 22.5 + (k % 3) * 1.2], 1.2); });
@@ -15623,8 +15722,44 @@ function lvScene(c) {
                 return seq;
             }
         }
+        if (kd === 'hd' && ph.fkc && kC >= 0 && kC !== kS) {
+            const fx = ph.fkc[0], fy = ph.fkc[1], side = fx < 50 ? -1 : 1, ob = {}, P = [50 + side * 4 + (Math.random() - .5) * 4, 8 + Math.random() * 3], d0 = nearOp([fx, fy], []), used = [];
+            fkBuild(fx, fy, kC);
+            if (d0 >= 0) {
+                seq.push({ i: op, k: d0, run: null, w: .7, cap: 'FAUL!' });
+                say(dn(d0) + ' faul yaptı, ' + nm(kC) + ' serbest vuruş kazandırdı');
+            }
+            O(ob, i, kC, [fx + (fx < 50 ? -1.4 : 1.4), fy + 1.6], 1.7);
+            O(ob, i, kS, P, 1.5);
+            X.forEach((p, k) => { if (!p || k === kS || k === kC || k === gk)
+                return; const s2 = sl(k); if (s2 === 'ST' || s2 === 'CAM' || s2 === 'LW' || s2 === 'RW' || s2 === 'CM') {
+                O(ob, i, k, [clamp(50 + (k % 2 ? -1 : 1) * (6 + (k % 3) * 3.2), 30, 70), 13 + (k % 3) * 2.2], 1.3);
+            } });
+            const dA = nearOp(P, used);
+            if (dA >= 0) {
+                used.push(dA);
+                O(ob, op, dA, [P[0] + (P[0] < 50 ? 1.2 : -1.2), P[1] + 1.8], 1.5);
+            }
+            for (let j = 0; j < 3; j++) {
+                const dd = nearOp([50 + (j - 1) * 9, 14], used);
+                if (dd >= 0) {
+                    used.push(dd);
+                    O(ob, op, dd, [50 + (j - 1) * 9, 13.5 + (j % 2) * 2], 1.4);
+                }
+            }
+            if (gko >= 0)
+                O(ob, op, gko, [50 - side * 2.5, 2.8], 1.2);
+            seq.push({ place: af([fx, fy]), ov: ob, w: 2.2, cap: 'SERBEST VURUŞ' });
+            say(nm(kC) + ' serbest vuruş için topun başında, ceza sahasına ortalayacak');
+            seq.push({ need: { i, k: kC, pt: af([fx + (fx < 50 ? -1.4 : 1.4), fy + 1.8]), r: 5 }, nb: 1, w: .8 });
+            seq.push({ i, k: kS, pt: af(P), run: null, ov: ob, w: 1.1, cap: 'ORTA!' });
+            lvFin(c, seq, kS, { cap: 'KAFA VURUŞU!' });
+            seq.long = 2.6;
+            return seq;
+        }
         if (kd === 'fk') {
-            const fx = clamp(50 + (Math.random() - .5) * 30, 28, 72), fy = 22 + Math.random() * 7, fp = [fx, fy], d0 = nearOp(fp, []), ob = {};
+            const fx = ph.fkp ? ph.fkp[0] : clamp(50 + (Math.random() - .5) * 30, 28, 72), fy = ph.fkp ? ph.fkp[1] : 22 + Math.random() * 7, fp = [fx, fy], d0 = nearOp(fp, []), ob = {};
+            fkBuild(fx, fy, kS);
             seq.push({ i: op, k: d0 >= 0 ? d0 : 0, run: null, w: .7, cap: 'FAUL!' });
             if (d0 >= 0)
                 say(dn(d0) + ' faul yaptı, ' + nm(kS) + ' serbest vuruş kazandırdı');
@@ -16037,6 +16172,8 @@ function lvSeq() {
         const pressed = opps.some(o => Math.hypot((o[0] - tf(A ? A.b : [50, 50])[0]) * .7, o[1] - tf(A ? A.b : [50, 50])[1]) < 7);
         while (chain.length < want) {
             const c = chain[chain.length - 1], pc = pos(c);
+            if (pc[1] < 24 && pc[0] > 22 && pc[0] < 78 && chain.length >= 2)
+                break; /* ceza sahasında top çevrilmez: şutu atacak kişiye gider */
             const cand = all.filter(k => k !== c && !chain.slice(-2).includes(k)).map(k => {
                 const pk = pos(k), dist = Math.hypot((pk[0] - pc[0]) * .7, pk[1] - pc[1]), prog = pc[1] - pk[1];
                 let s = 0;
@@ -16075,6 +16212,10 @@ function lvSeq() {
                 }
                 if (k === gk)
                     s -= (pc[1] > 82 ? -.2 : 2.2);
+                if (pk[1] < 20 && pk[0] > 24 && pk[0] < 76)
+                    s -= 4.5; /* şutçu dışındaki oyuncu ceza sahasında topu tutmasın */
+                if (pc[1] < 34 && pk[1] > pc[1] + 4)
+                    s -= 1.6; /* hücum bölgesinde geri/yan çevirme azalsın */
                 return { k, w: Math.exp(s * 1.15) };
             });
             if (!cand.length)
@@ -16087,7 +16228,7 @@ function lvSeq() {
     const sc = lvScene(ctx);
     if (sc && sc.length)
         return sc;
-    const bq = lvTf(i, LV.A ? LV.A.b : [50, 50]), n = ph.ev ? 5 : clamp(Math.round(3 + ph.d * 3) + (bq[1] > 66 ? (Math.random() < .6 ? 2 : 1) : 0), 3, 7);
+    const bq = lvTf(i, LV.A ? LV.A.b : [50, 50]), n = ph.ev ? 6 : clamp(Math.round(5 + ph.d * 3) + (bq[1] > 66 ? (Math.random() < .6 ? 2 : 1) : 0), 5, 10); /* sakin dakikalarda sabırlı oyun kurma */
     const fl = wpick([{ k: 'L', w: .36 }, { k: 'C', w: .28 }, { k: 'R', w: .36 }]);
     const want = n - (kS >= 0 ? (kC >= 0 ? 2 : 1) : 0);
     const chain = mkChain(want, fl, [kS, kC]);
@@ -17673,7 +17814,7 @@ function euMatch(H, A, neu) {
         return { hg: res.hg, ag: res.ag, mine: true, ev: res.ev, injs: res.injs, xh: mp(res.rh.xi), xa: mp(res.ra.xi), tl: res.tl, st: res.st, pr: res.pr, det: res.det };
     }
     const me = G.eu.me, sh = euS(H), sa = euS(A);
-    const hg = pois(clamp(1.3 + (sh - sa) * .055 + (neu ? 0 : .2), .2, 4)), ag = pois(clamp(1.0 + (sa - sh) * .055, .2, 4));
+    const hg = pois(clamp(1.3 + (sh - sa) * .055 + (neu ? 0 : .1), .2, 4)), ag = pois(clamp(1.0 + (sa - sh) * .055, .2, 4));
     const mine = H === me || A === me, r = { hg, ag, mine, ev: [], injs: [] };
     if (mine) {
         r.xh = xiOfK(H);
